@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تعميم عرض – سلطنة عمان</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --gold:#c9a24d;
+  --gold-soft:#f4ecd9;
+  --brown-soft:#efe6dc;
+  --black:#000;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:"Cairo", Tahoma, Arial, sans-serif;
+  background:var(--brown-soft);
+  color:#000;
+  direction:rtl;
+}
+
+.box{
+  max-width:900px;
+  margin:24px auto;
+  background:#fff;
+  border:3px solid var(--black);
+  border-radius:16px;
+  overflow:hidden;
+}
+
+.header{
+  background:linear-gradient(135deg,var(--gold),var(--gold-soft));
+  border-bottom:3px solid var(--black);
+  padding:16px;
+  text-align:center;
+  font-weight:900;
+  font-size:18px;
+}
+
+.content{
+  padding:20px;
+  font-size:15px;
+  font-weight:700;
+  line-height:1.9;
+}
+
+.badge{
+  display:inline-block;
+  margin:6px 4px 0;
+  padding:6px 14px;
+  border:2px solid var(--black);
+  border-radius:999px;
+  background:#fff;
+  font-weight:900;
+}
+
+.period{
+  margin:16px 0;
+  padding:12px;
+  border:2px dashed var(--black);
+  border-radius:12px;
+  background:var(--gold-soft);
+  text-align:center;
+  font-weight:900;
+}
+
+.table-wrap{
+  border:2px solid var(--black);
+  border-radius:12px;
+  overflow:hidden;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:14px;
+}
+
+th,td{
+  border:2px solid var(--black);
+  padding:10px;
+  font-weight:800;
+}
+
+th{
+  background:linear-gradient(135deg,var(--gold),var(--gold-soft));
+  text-align:center;
+  font-weight:900;
+}
+
+td:nth-child(1){
+  background:var(--gold-soft);
+  text-align:center;
+  font-weight:900;
+  white-space:nowrap;
+}
+
+td:nth-child(2){
+  text-align:center;
+  font-weight:900;
+  white-space:nowrap;
+}
+
+tbody tr:nth-child(even) td{
+  background:#faf7f2;
+}
+tbody tr:nth-child(even) td:nth-child(1){
+  background:var(--gold-soft);
+}
+
+.note{
+  margin-top:14px;
+  padding:12px;
+  border:2px solid var(--black);
+  border-radius:12px;
+  background:var(--brown-soft);
+  text-align:center;
+  font-weight:900;
+}
+
+.footer{
+  border-top:3px solid var(--black);
+  padding:12px;
+  text-align:center;
+  font-size:13px;
+  font-weight:900;
+  background:linear-gradient(135deg,var(--gold-soft),#fff);
+}
+
+@media print{
+  body{
+    background:#fff;
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="box">
+
+  <div class="header">
+    تعميم – عرض (حبة + 2 حبة مجاناً) – سلطنة عُمان
+  </div>
+
+  <div class="content">
+    <p><strong>الأخوة / فريق المبيعات (سلطنة عُمان)</strong> المحترمين ،،،</p>
+
+    <p>
+      بعد التحية ،،،<br><br>
+      نفيدكم بأنه تم تفعيل عرض
+      <span class="badge">حبة + 2 حبة مجاناً</span>
+      <span class="badge">(من نفس المنتجات)</span>
+      <span class="badge">(يدفع العميل قيمة الحبة الأعلى سعراً)</span>
+      على المنتجات الموضحة أدناه.
+    </p>
+
+    <div class="period">
+      فترة العرض: من <strong>01 / 01 / 2026م</strong> إلى <strong>24 / 01 / 2026م</strong>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>الدولة</th>
+            <th>الكود</th>
+            <th>الاسم</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>عُمان</td><td>2265</td><td>عبق للشعر</td></tr>
+          <tr><td>عُمان</td><td>30011</td><td>تعليقة سيارة رسمي</td></tr>
+          <tr><td>عُمان</td><td>2114</td><td>بخاخ رسمي الجديد</td></tr>
+          <tr><td>عُمان</td><td>30013</td><td>تعليقة سيارة في آي بي</td></tr>
+          <tr><td>عُمان</td><td>2105</td><td>بخاخ الفخامة</td></tr>
+          <tr><td>عُمان</td><td>32070</td><td>عود انسنس</td></tr>
+          <tr><td>عُمان</td><td>2197</td><td>بخاخ مخلط الشيوخ الجديد</td></tr>
+          <tr><td>عُمان</td><td>2092</td><td>بخاخ ريتاج</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      تنويه: يتم احتساب قيمة <strong>الحبة الأعلى سعراً</strong> ضمن العرض.
+    </div>
+  </div>
+
+  <div class="footer">
+    ولكم وافر الشكر والتقدير
+  </div>
+
+</div>
+</body>
+</html>
